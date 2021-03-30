@@ -9,6 +9,7 @@ Challenges will be submitted as issues. Voting on these (👍) should be restric
 1. Each week, a challenge will be added to the repository and posted on the CodeConnector [Slack](https://join.slack.com/t/code-connector/shared_invite/zt-6e1idsg6-wYI1hdfk_hR_QKahSBwldQ) in `#code`. Challenges will typically 'go live' on Friday (we may also try Monday to see how this impacts the project). 
 1. The following Tuesday at 12pm CST, there will be a CodeConnector meetup where we will 'mob' the solution virtually via Zoom.
 1. The meetup ('mob') solution will be committed to the repository.
+1. Survey will be used so that participants can answer what was enjoyed, what wasn't, and what could be better.
 1. Participants can also submit individual solutions following the guidelines below.
 
 ## Solutions

@@ -1,4 +1,4 @@
-Code Dojo is a meetup where people can practice getting better at coding and you have a mentor there to help you through the process.
+Code Dojo is a meetup where people can practice getting better at coding and have a mentor there to help guide them through the process.
 
 There are three roles during the meetup:
 

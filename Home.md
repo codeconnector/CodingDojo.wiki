@@ -2,7 +2,7 @@ Welcome to the CodingDojo wiki!
 
 # Challenges
 
-Challenges will be submitted as issues. Voting on these (👍) should be restricted to one vote per person each week.
+Challenges will be submitted as issues. Vote (👍) on the challenges you think we should tackle.
 
 ## The Weekly Flow
 
@@ -21,6 +21,10 @@ Challenges will be submitted as issues. Voting on these (👍) should be restric
 1. Participants can submit individual solutions following the guidelines below.
 
 ## Solutions
+
+Solutions can be in whatever language you would like. Just because a challenge has a submitted solution does not mean that you can't contribute. We enjoy seeing how different people implement different solutions.
+
+In order to submit a solution you will need to fork this repository, commit your changes into your fork, and then open a pull request (PR) to the main repository. At this point we will get a code reviewer to walk through the solution with you and make sure that everything is in order before merging to the main project.
 
 - The mob solution will be titled mob.[lang] in the `/solutions/lang/mob` directory for that challenge.
 - Individual solutions will be submitted through Pull Request (PR) from your individual fork of the [CodeDojo](https://github.com/codeconnector/CodingDojo) repository. Code reviewers can/will assist with forming the solution such that it can be understood by others and be displayed for learning purposes.

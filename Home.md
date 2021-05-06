@@ -22,9 +22,9 @@ Challenges will be submitted as issues. Voting on these (👍) should be restric
 
 ## Solutions
 
-- The mob solution will be titled mob.[lang] in the `/solutions` directory for that challenge.
+- The mob solution will be titled mob.[lang] in the `/solutions/lang/mob` directory for that challenge.
 - Individual solutions will be submitted through Pull Request (PR) from your individual fork of the [CodeDojo](https://github.com/codeconnector/CodingDojo) repository. Code reviewers can/will assist with forming the solution such that it can be understood by others and be displayed for learning purposes.
-- Solutions may be submitted by anyone after that solution is merged. Any and all solutions of this type should be named with the person's GitHub username and the lang. 
-    - For example: `xanderyzwich.py` for a python solution by 'xandyyzwich' (GitHub username)
+- Solutions may be submitted by anyone after the weekly meetup. Any and all solutions of this type should be named with the person's GitHub username and the lang, and placed into the `solutions/lang/username` folder (you can create the folders you need) for that challenge. 
+    - For example: `solutions/python/xanderyzwich/xanderyzwich.py` for a python solution by 'xanderyzwich' (GitHub username)
 - **No individual solutions will be accepted in PR before the mob/meetup.**
 
